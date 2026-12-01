@@ -361,15 +361,16 @@ footer{border-top:1px solid var(--line);padding-block:34px;background:var(--surf
 .pkteam::before{content:"✿  ❀  ✦  ♥  ✿  ❀  ✦  ♥  ✿  ❀  ✦  ♥  ✿  ❀  ✦  ♥";position:absolute;left:0;right:0;bottom:-60px;z-index:1;pointer-events:none;font-size:34px;letter-spacing:38px;white-space:nowrap;color:rgba(255,255,255,.9);text-shadow:0 0 14px #fff;animation:pkfloatup 9s linear infinite}
 .pkteam::after{content:"♥  ✦  ❀  ✿  ♥  ✦  ❀  ✿  ♥  ✦  ❀  ✿  ♥  ✦  ❀  ✿";position:absolute;left:-60px;right:0;bottom:-60px;z-index:1;pointer-events:none;font-size:22px;letter-spacing:60px;white-space:nowrap;color:rgba(255,255,255,.75);animation:pkfloatup 13s linear infinite;animation-delay:-5s}
 .pkinner{max-width:1100px;margin:0 auto}
-.pkteam h2{color:#8a2c4d;font-size:clamp(2rem,5vw,3.2rem);margin:0 0 8px;text-shadow:0 2px 0 #fff,0 5px 0 #f4b6c9,0 8px 0 #e68fab,0 14px 22px rgba(138,44,77,.35);animation:pkwave 3.5s ease-in-out infinite;transform-origin:left center}
+.pkteam h2{color:#8a2c4d;font-size:clamp(2rem,5vw,3.2rem);margin:0 0 8px;text-shadow:0 6px 16px rgba(138,44,77,.25);text-decoration:none;animation:pkwave 3.5s ease-in-out infinite;transform-origin:left center}
 .pkteam .pksub{color:#7a3552;margin:0 0 40px;font-size:1.05rem}
 .pkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px}
-.pkcard{position:relative;overflow:hidden;text-align:center;padding:30px 16px 28px;background:linear-gradient(145deg,#fff,#fff0f5);border:3px solid #fff;border-radius:26px;transform-style:preserve-3d;animation:pk3d 6s ease-in-out infinite;box-shadow:0 35px 55px -15px rgba(160,70,100,.45),0 8px 0 #f4b6c9,0 12px 0 #e68fab}
+.pkcard{position:relative;overflow:hidden;text-align:center;padding:30px 16px 28px;background:linear-gradient(145deg,#fff,#fff0f5);border:3px solid #fff;border-radius:26px;transform-style:preserve-3d;animation:pk3d 6s ease-in-out infinite;box-shadow:0 35px 55px -15px rgba(160,70,100,.45)}
 .pkcard:nth-child(2){animation-delay:1s}
 .pkcard:nth-child(3){animation-delay:2s}
 .pkcard::after{content:"";position:absolute;top:0;left:-130%;width:50%;height:100%;pointer-events:none;background:linear-gradient(110deg,transparent,rgba(240,150,180,.4),transparent);animation:pkshine 3.2s ease-in-out infinite}
 .pkcard:hover{animation:pkflip 1s ease}
 .pkav{width:78px;height:78px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;color:#8a2c4d;background:#fff;animation:pkspin 4s ease-in-out infinite,pkpulse 2s ease-in-out infinite}
+.pkteam *{text-decoration:none!important}
 .pkcard b{display:block;font-size:1.2rem;color:#5a1f38}
 .pkcard .pkrole{display:block;font-size:.95rem;color:#8a4b66;margin:6px 0 16px;line-height:1.4}
 .pkcard a{display:inline-block;padding:8px 20px;border-radius:99px;color:#fff;text-decoration:none;font-weight:700;background:linear-gradient(#eb9ab5,#d9708f);box-shadow:0 5px 0 #b04a69,0 10px 16px rgba(160,70,100,.35);animation:pkbtn 2s ease-in-out infinite}
@@ -684,9 +685,8 @@ footer{border-top:1px solid var(--line);padding-block:34px;background:var(--surf
       <p>Meet the leaders of MIDG Academy of Education Services.</p>
     </div>
     <div class="leaders">
-      <div class="leader rv"><div class="avatar"><span>IM</span></div><h3>Mrs. Indra M</h3><div class="role">Co-Founder &amp; Managing Director</div><a class="ph" href=</a></div>
-      <div class="leader rv"><div class="avatar"><span>SG</span></div><h3>Dr. S. Gayathri</h3><div class="role">Co-Founder &amp; Academic Head</div><a class="ph" href=</a></div>
-      <div class="leader rv"><div class="avatar"><span>DM</span></div><h3>Dr. Durga M</h3><div class="role">DM (Hons.)<br>Founder &amp; Chairperson</div><a class="ph" href=</a></div>
+      <div class="leader rv"><div class="avatar"><span>IM</span></div><h3>Mrs. Indra M</h3><div class="role">Co-Founder &amp; Managing Director</div></div>
+      <div class="leader rv"><div class="avatar"><span>SG</span></div><h3>Dr. S. Gayathri</h3><div class="role">Co-Founder &amp; Academic Head</div></div>
     </div>
   </div>
 </section> 
@@ -695,9 +695,8 @@ footer{border-top:1px solid var(--line);padding-block:34px;background:var(--surf
     <h2>Our leadership team.</h2>
     <p class="pksub">Meet the leaders of MIDG Academy of Education Services.</p>
     <div class="pkgrid">
-      <div class="pkcard"><div class="pkav">IM</div><b>Mrs. Indra M</b><span class="pkrole">Co-Founder &amp; Managing Director</span><a href="tel:+919003140003">9003140003</a></div>
-      <div class="pkcard"><div class="pkav">SG</div><b>Dr. S. Gayathri</b><span class="pkrole">Co-Founder &amp; Academic Head</span><a href="tel:+918825712128">8825712128</a></div>
-      <div class="pkcard"><div class="pkav">DM</div><b>Dr. Durga M</b><span class="pkrole">DM (Hons.)<br>Founder &amp; Chairperson</span><a href="tel:+918754064171">8754064171</a></div>
+      <div class="pkcard"><div class="pkav">IM</div><b>Mrs. Indra M</b><span class="pkrole">Co-Founder &amp; Managing Director</span></div>
+      <div class="pkcard"><div class="pkav">SG</div><b>Dr. S. Gayathri</b><span class="pkrole">Co-Founder &amp; Academic Head</span></div>
     </div>
   </div>
 </section>
